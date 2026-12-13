@@ -101,7 +101,10 @@ export default function Projects() {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.5 }}
       >
-        <p className="text-sm uppercase tracking-[0.3em] text-beige mb-3">
+        <p
+          data-scramble
+          className="text-sm uppercase tracking-[0.3em] text-beige mb-3"
+        >
           Selected work
         </p>
         <motion.h2 className="text-4xl md:text-5xl font-semibold mb-4">
@@ -117,6 +120,7 @@ export default function Projects() {
         {projects.map((project, i) => (
           <motion.article
             key={i}
+            data-card
             className="group flex flex-col h-full overflow-hidden rounded-3xl border border-zinc-700 bg-secondary p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-accent hover:shadow-[0_20px_40px_rgba(0,0,0,0.25)]"
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -143,6 +147,7 @@ export default function Projects() {
                 {project.tech.map((tech, j) => (
                   <span
                     key={j}
+                    data-tag
                     className="rounded-full bg-zinc-800 px-3 py-1 text-[0.72rem] text-beige/80 capitalize"
                   >
                     {tech}

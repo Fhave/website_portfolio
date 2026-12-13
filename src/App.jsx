@@ -9,18 +9,29 @@ import Resume from "./components/Resume";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
+import ScrollProgress from "./components/ScrollProgress";
+import { useRef } from "react";
+import { useSiteAnimations } from "./hooks/useSiteAnimations";
+
 export default function App() {
+
+  const app = useRef(null);
+  useSiteAnimations(app);
+
   return (
     <main className="bg-[#131517] text-[#cdcdcd] font-mono scroll-smooth">
-      <Navbar />
-      <Hero />
-      <About />
-      <Skills />
-      <Projects />
-      <Articles />
-      <Resume />
-      <Contact />
-      <Footer />
+      <div ref={app}>
+        <ScrollProgress />
+        <Navbar />
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <Articles />
+        <Resume />
+        <Contact />
+        <Footer />
+      </div>
     </main>
   );
 }
