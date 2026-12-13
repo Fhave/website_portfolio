@@ -14,7 +14,10 @@ export default function Resume() {
         viewport={{ once: true }}
         transition={{ duration: 0.7 }}
       >
-        <p className="text-sm uppercase tracking-[0.3em] text-subtle mb-4">
+        <p
+          data-scramble
+          className="text-sm uppercase tracking-[0.3em] text-subtle mb-4"
+        >
           History
         </p>
         <h2 className="text-3xl md:text-4xl font-semibold text-accent mb-4">
