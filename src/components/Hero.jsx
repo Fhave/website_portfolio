@@ -15,7 +15,7 @@ export default function Hero() {
       const mm = gsap.matchMedia();
 
       mm.add("(prefers-reduced-motion: no-preference)", () => {
-        const split = SplitText.create(".hero-title", { type: "chars" });
+        const split = SplitText.create(".hero-title", { type: "words, chars" });
 
         gsap
           .timeline({ delay: 0.6 })
@@ -64,7 +64,7 @@ export default function Hero() {
     >
       <div className="hero-parallax max-w-3xl w-full">
         <motion.div
-          className="w-full rounded-[2rem] border border-white/10 bg-white/5 p-10 shadow-2xl shadow-black/20 backdrop-blur-xl"
+          className="w-full rounded-[2rem] border border-white/10 bg-white/5 p-6 sm:p-10 shadow-2xl shadow-black/20 backdrop-blur-xl"
           initial={{ opacity: 0, y: -60 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
@@ -78,7 +78,7 @@ export default function Hero() {
               Welcome
             </p>
           </div>
-          <h2 className="hero-title text-4xl md:text-6xl font-bold leading-tight text-white">
+          <h2 className="hero-title text-3xl sm:text-4xl md:text-6xl font-bold leading-tight text-white">
             Hi, I'm Iyobosa
           </h2>
           <p className="hero-text mt-6 text-base md:text-xl leading-relaxed text-white/80">
