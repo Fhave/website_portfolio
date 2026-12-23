@@ -53,7 +53,10 @@ export default function Skills() {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7 }}
       >
-        <p className="text-sm uppercase tracking-[0.3em] text-subtle mb-4">
+        <p
+          data-scramble
+          className="text-sm uppercase tracking-[0.3em] text-subtle mb-4"
+        >
           My toolbox
         </p>
         <h2 className="text-3xl md:text-4xl font-semibold text-accent mb-4">
@@ -66,6 +69,7 @@ export default function Skills() {
       </motion.div>
 
       <motion.div
+        data-stagger
         className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-12 sm:gap-16"
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
@@ -74,6 +78,7 @@ export default function Skills() {
         {skills.map((skill, index) => (
           <motion.figure
             key={skill.name}
+            data-item
             className="group flex flex-col items-center justify-center rounded-3xl border border-beige/20 bg-white/5 p-6 text-subtle shadow-[0_18px_90px_-70px_rgba(255,255,255,0.1)] transition duration-300 ease-out hover:-translate-y-1 hover:border-accent/40 hover:text-accent cursor-pointer"
             aria-label={skill.name}
             initial={{ opacity: 0, y: 20, scale: 0.98 }}

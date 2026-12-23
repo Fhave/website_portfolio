@@ -104,6 +104,7 @@ export default function Navbar() {
       <AnimatePresence>
         {isOpen && (
           <motion.div
+            data-line
             className="lg:hidden bg-black/95 border-t border-zinc-800 px-5 py-4 rounded-b-xl max-h-[80vh] overflow-y-auto"
             initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
@@ -123,7 +124,10 @@ export default function Navbar() {
                 </motion.a>
               ))}
 
-              <div className="flex items-center justify-around mt-4 pt-4 border-t border-zinc-800">
+              <div
+                data-line
+                className="flex items-center justify-around mt-4 pt-4 border-t border-zinc-800"
+              >
                 {socials.map((s, i) => (
                   <a
                     key={i}

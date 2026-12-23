@@ -69,7 +69,10 @@ export default function Contact() {
         viewport={{ once: true }}
         transition={{ duration: 0.7 }}
       >
-        <p className="text-sm uppercase tracking-[0.3em] text-subtle mb-4">
+        <p
+          data-scramble
+          className="text-sm uppercase tracking-[0.3em] text-subtle mb-4"
+        >
           Connection
         </p>
         <h2 className="text-3xl md:text-4xl font-semibold text-accent mb-4">
@@ -95,12 +98,18 @@ export default function Contact() {
           <div className="flex flex-col">
             <span className="text-xs uppercase tracking-widest text-subtle/50 font-mono">Current Availability</span>
             <span className="text-accent flex items-center gap-2 mt-1.5 font-medium">
-              <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+              <span
+                data-pulse
+                className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"
+              />
               Open to roles & freelance projects
             </span>
           </div>
 
-          <div className="flex flex-col pt-4 border-t border-subtle/10">
+          <div
+            data-line
+            className="flex flex-col pt-4 border-t border-subtle/10"
+          >
             <span className="text-xs uppercase tracking-widest text-subtle/50 font-mono">Direct Communication</span>
             <a href="mailto:omosiyobo@gmail.com" className="text-subtle hover:text-accent transition-colors duration-200 mt-1.5 break-all">
               omosiyobo@gmail.com

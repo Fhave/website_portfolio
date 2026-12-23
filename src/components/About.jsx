@@ -44,7 +44,10 @@ export default function About() {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.7 }}
       >
-        <p className="text-sm uppercase tracking-[0.3em] text-subtle mb-4">
+        <p
+          data-scramble
+          className="text-sm uppercase tracking-[0.3em] text-subtle mb-4"
+        >
           About Me
         </p>
         <h2 className="text-3xl md:text-4xl font-semibold text-accent mb-4">
@@ -90,7 +93,10 @@ export default function About() {
         </div>
 
         {/* Right Side: Core Values Sidebar (Spans 1 column) */}
-        <div className="space-y-6 border-t md:border-t-0 md:border-l border-subtle/20 pt-8 md:pt-0 md:pl-8">
+        <div
+          data-line
+          className="space-y-6 border-t md:border-t-0 md:border-l border-subtle/20 pt-8 md:pt-0 md:pl-8"
+        >
           <motion.h3
             variants={itemVariants}
             className="text-xs font-bold uppercase tracking-widest text-accent/80 mb-4"

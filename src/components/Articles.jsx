@@ -70,7 +70,10 @@ export default function Articles() {
         viewport={{ once: true }}
         transition={{ duration: 0.5 }}
       >
-        <p className="text-sm uppercase tracking-[0.3em] text-beige mb-3">
+        <p
+          data-scramble
+          className="text-sm uppercase tracking-[0.3em] text-beige mb-3"
+        >
           From the notebook
         </p>
         <h2 className="text-4xl md:text-5xl font-semibold mb-4">Articles</h2>
